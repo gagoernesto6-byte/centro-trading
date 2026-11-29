@@ -2,7 +2,7 @@
  "precios": {
   "NQ=F": 26793.0,
   "ES=F": 7316.5,
-  "BTC-USD": 59256.69140625,
+  "BTC-USD": 58351.8984375,
   "GC=F": 3674.699951171875,
   "CL=F": 82.81999969482422,
   "^VIX": 23.809999465942383
@@ -339,7 +339,8 @@
   "redondo-ES=F-7250": "2026-11-27T14:44:51.102899+00:00",
   "mov-GC=F-up": "2026-11-27T14:44:52.148953+00:00",
   "redondo-ES=F-7300": "2026-11-27T22:59:07.411036+00:00",
-  "nivel-BTC-USD-mínimo-59879": "2026-11-27T22:59:07.635440+00:00"
+  "nivel-BTC-USD-mínimo-59879": "2026-11-27T22:59:07.635440+00:00",
+  "nivel-BTC-USD-mínimo-58896": "2026-11-29T10:50:49.800727+00:00"
  },
  "gamma": {
   "SPY": {
@@ -352,6 +353,13 @@
   }
  },
  "historial": [
+  {
+   "clave": "nivel-BTC-USD-mínimo-58896",
+   "titulo": "Bitcoin cruzó hacia abajo ⬇️ el mínimo de ayer (PDL)",
+   "texto": "Nivel 58,896.08 · precio 58,351.90. Zona de liquidez: ojo con barridas y rupturas falsas.",
+   "prioridad": 3,
+   "hora": "29-nov 06:50"
+  },
   {
    "clave": "redondo-NQ=F-26500",
    "titulo": "Nasdaq (NQ) cruzó el número redondo 26,500",
@@ -694,14 +702,7 @@
    "texto": "Precio 25,698.00. En números redondos se juntan órdenes y stops.",
    "prioridad": 3,
    "hora": "22-nov 23:02"
-  },
-  {
-   "clave": "redondo-ES=F-7050",
-   "titulo": "S&P 500 (ES) cruzó el número redondo 7,050",
-   "texto": "Precio 7,069.50. En números redondos se juntan órdenes y stops.",
-   "prioridad": 3,
-   "hora": "22-nov 23:02"
   }
  ],
- "btc_precio": 59263.6
+ "btc_precio": 58349.1
 }
