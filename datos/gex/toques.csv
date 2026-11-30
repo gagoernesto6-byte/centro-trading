@@ -185,3 +185,9 @@ sesion,mercado,pared,nivel,toques,roto
 29-Nov,ES,Call wall,7232.3,0,False
 29-Nov,ES,Put wall,7031.4,0,False
 29-Nov,ES,Gamma flip,7319.39,1,True
+30-Nov,NQ,Call wall,28018.09,0,False
+30-Nov,NQ,Put wall,26369.97,0,False
+30-Nov,NQ,Gamma flip,26862.73,1,True
+30-Nov,ES,Call wall,7232.3,0,False
+30-Nov,ES,Put wall,7031.4,0,False
+30-Nov,ES,Gamma flip,7319.39,1,True
