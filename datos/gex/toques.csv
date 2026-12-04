@@ -213,5 +213,5 @@ sesion,mercado,pared,nivel,toques,roto
 04-Dec,NQ,Put wall,27088.3,2,True
 04-Dec,NQ,Gamma flip,27288.47,1,True
 04-Dec,ES,Call wall,7512.03,0,False
-04-Dec,ES,Put wall,7311.71,2,False
+04-Dec,ES,Put wall,7311.71,4,True
 04-Dec,ES,Gamma flip,7376.42,1,True
