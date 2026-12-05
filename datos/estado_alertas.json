@@ -1,10 +1,10 @@
 {
  "precios": {
-  "NQ=F": 26925.0,
+  "NQ=F": 26937.75,
   "ES=F": 7305.0,
-  "BTC-USD": 44554.91015625,
+  "BTC-USD": 42032.19921875,
   "GC=F": 3783.300048828125,
-  "CL=F": 83.06999969482422,
+  "CL=F": 83.1500015258789,
   "^VIX": 21.649999618530273
  },
  "enviadas": {
@@ -265,7 +265,7 @@
   "redondo-BTC-USD-66000": "2026-11-14T18:24:41.547040+00:00",
   "redondo-BTC-USD-64000": "2026-11-18T17:50:54.761966+00:00",
   "btc-put wall-64": "2026-11-18T01:20:32.718975+00:00",
-  "mov-BTC-USD-up": "2026-11-15T09:27:07.681192+00:00",
+  "mov-BTC-USD-up": "2026-12-05T13:50:02.473783+00:00",
   "btc-put wall-65": "2026-11-15T09:27:15.608130+00:00",
   "nivel-GC=F-mínimo-3871": "2026-11-16T07:52:02.662030+00:00",
   "nivel-NQ=F-mínimo-27695": "2026-11-16T18:00:15.877097+00:00",
@@ -365,7 +365,8 @@
   "redondo-BTC-USD-46000": "2026-12-04T23:44:14.831391+00:00",
   "nivel-GC=F-máximo-3804": "2026-12-04T23:44:15.062194+00:00",
   "btc-put wall-50": "2026-12-04T23:44:19.694974+00:00",
-  "btc-put wall-45": "2026-12-05T04:45:17.365801+00:00"
+  "btc-put wall-45": "2026-12-05T04:45:17.365801+00:00",
+  "redondo-BTC-USD-44000": "2026-12-05T13:50:02.473891+00:00"
  },
  "gamma": {
   "SPY": {
@@ -378,6 +379,20 @@
   }
  },
  "historial": [
+  {
+   "clave": "mov-BTC-USD-up",
+   "titulo": "Bitcoin 📈 sube +1.89 % en 1 h",
+   "texto": "Precio 42,032.20. Movimiento fuerte: revisa noticias antes de operar.",
+   "prioridad": 4,
+   "hora": "05-dic 09:50"
+  },
+  {
+   "clave": "redondo-BTC-USD-44000",
+   "titulo": "Bitcoin cruzó el número redondo 44,000",
+   "texto": "Precio 42,032.20. En números redondos se juntan órdenes y stops.",
+   "prioridad": 3,
+   "hora": "05-dic 09:50"
+  },
   {
    "clave": "btc-put wall-45",
    "titulo": "Bitcoin cruzó el put wall (~45,000)",
@@ -713,21 +728,7 @@
    "texto": "Nivel 7,343.00 · precio 7,347.00. Zona de liquidez: ojo con barridas y rupturas falsas.",
    "prioridad": 3,
    "hora": "29-nov 21:14"
-  },
-  {
-   "clave": "nivel-GC=F-máximo-3684",
-   "titulo": "Oro cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
-   "texto": "Nivel 3,683.50 · precio 3,724.00. Zona de liquidez: ojo con barridas y rupturas falsas.",
-   "prioridad": 3,
-   "hora": "29-nov 21:14"
-  },
-  {
-   "clave": "redondo-GC=F-3700",
-   "titulo": "Oro cruzó el número redondo 3,700",
-   "texto": "Precio 3,724.00. En números redondos se juntan órdenes y stops.",
-   "prioridad": 3,
-   "hora": "29-nov 21:14"
   }
  ],
- "btc_precio": 44507.8
+ "btc_precio": 42026.5
 }
