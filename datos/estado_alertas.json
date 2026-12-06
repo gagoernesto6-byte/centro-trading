@@ -2,7 +2,7 @@
  "precios": {
   "NQ=F": 26937.75,
   "ES=F": 7305.0,
-  "BTC-USD": 44912.2109375,
+  "BTC-USD": 46132.73828125,
   "GC=F": 3783.300048828125,
   "CL=F": 83.1500015258789,
   "^VIX": 21.649999618530273
@@ -362,11 +362,12 @@
   "rango-ES=F-20261204": "2026-12-04T17:00:47.355756+00:00",
   "rango-NQ=F-20261204": "2026-12-04T17:00:47.355795+00:00",
   "nivel-ES=F-mínimo-7316": "2026-12-04T23:44:14.610352+00:00",
-  "redondo-BTC-USD-46000": "2026-12-04T23:44:14.831391+00:00",
+  "redondo-BTC-USD-46000": "2026-12-06T19:04:30.740535+00:00",
   "nivel-GC=F-máximo-3804": "2026-12-04T23:44:15.062194+00:00",
   "btc-put wall-50": "2026-12-04T23:44:19.694974+00:00",
   "btc-put wall-45": "2026-12-05T04:45:17.365801+00:00",
-  "redondo-BTC-USD-44000": "2026-12-06T10:57:28.925057+00:00"
+  "redondo-BTC-USD-44000": "2026-12-06T10:57:28.925057+00:00",
+  "nivel-BTC-USD-máximo-45845": "2026-12-06T19:04:30.740470+00:00"
  },
  "gamma": {
   "SPY": {
@@ -379,6 +380,20 @@
   }
  },
  "historial": [
+  {
+   "clave": "nivel-BTC-USD-máximo-45845",
+   "titulo": "Bitcoin cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
+   "texto": "Nivel 45,844.73 · precio 46,132.74. Zona de liquidez: ojo con barridas y rupturas falsas.",
+   "prioridad": 3,
+   "hora": "06-dic 15:04"
+  },
+  {
+   "clave": "redondo-BTC-USD-46000",
+   "titulo": "Bitcoin cruzó el número redondo 46,000",
+   "texto": "Precio 46,132.74. En números redondos se juntan órdenes y stops.",
+   "prioridad": 3,
+   "hora": "06-dic 15:04"
+  },
   {
    "clave": "redondo-BTC-USD-44000",
    "titulo": "Bitcoin cruzó el número redondo 44,000",
@@ -714,21 +729,7 @@
    "texto": "Precio 59,252.55. En números redondos se juntan órdenes y stops.",
    "prioridad": 3,
    "hora": "30-nov 05:54"
-  },
-  {
-   "clave": "nivel-NQ=F-máximo-26869",
-   "titulo": "Nasdaq (NQ) cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
-   "texto": "Nivel 26,868.75 · precio 27,025.25. Zona de liquidez: ojo con barridas y rupturas falsas.",
-   "prioridad": 3,
-   "hora": "29-nov 21:14"
-  },
-  {
-   "clave": "redondo-NQ=F-27000",
-   "titulo": "Nasdaq (NQ) cruzó el número redondo 27,000",
-   "texto": "Precio 27,025.25. En números redondos se juntan órdenes y stops.",
-   "prioridad": 3,
-   "hora": "29-nov 21:14"
   }
  ],
- "btc_precio": 44917.2
+ "btc_precio": 46131.6
 }
