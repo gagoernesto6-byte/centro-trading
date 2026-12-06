@@ -2,7 +2,7 @@
  "precios": {
   "NQ=F": 26937.75,
   "ES=F": 7305.0,
-  "BTC-USD": 43741.359375,
+  "BTC-USD": 44912.2109375,
   "GC=F": 3783.300048828125,
   "CL=F": 83.1500015258789,
   "^VIX": 21.649999618530273
@@ -366,7 +366,7 @@
   "nivel-GC=F-máximo-3804": "2026-12-04T23:44:15.062194+00:00",
   "btc-put wall-50": "2026-12-04T23:44:19.694974+00:00",
   "btc-put wall-45": "2026-12-05T04:45:17.365801+00:00",
-  "redondo-BTC-USD-44000": "2026-12-05T13:50:02.473891+00:00"
+  "redondo-BTC-USD-44000": "2026-12-06T10:57:28.925057+00:00"
  },
  "gamma": {
   "SPY": {
@@ -379,6 +379,13 @@
   }
  },
  "historial": [
+  {
+   "clave": "redondo-BTC-USD-44000",
+   "titulo": "Bitcoin cruzó el número redondo 44,000",
+   "texto": "Precio 44,912.21. En números redondos se juntan órdenes y stops.",
+   "prioridad": 3,
+   "hora": "06-dic 06:57"
+  },
   {
    "clave": "mov-BTC-USD-up",
    "titulo": "Bitcoin 📈 sube +1.89 % en 1 h",
@@ -721,14 +728,7 @@
    "texto": "Precio 27,025.25. En números redondos se juntan órdenes y stops.",
    "prioridad": 3,
    "hora": "29-nov 21:14"
-  },
-  {
-   "clave": "nivel-ES=F-máximo-7343",
-   "titulo": "S&P 500 (ES) cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
-   "texto": "Nivel 7,343.00 · precio 7,347.00. Zona de liquidez: ojo con barridas y rupturas falsas.",
-   "prioridad": 3,
-   "hora": "29-nov 21:14"
   }
  ],
- "btc_precio": 43744.2
+ "btc_precio": 44917.2
 }
