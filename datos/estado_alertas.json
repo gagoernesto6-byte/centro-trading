@@ -1,11 +1,11 @@
 {
  "precios": {
-  "NQ=F": 26763.0,
-  "ES=F": 7283.0,
-  "BTC-USD": 46087.01171875,
-  "GC=F": 3813.60009765625,
-  "CL=F": 83.38999938964844,
-  "^VIX": 21.649999618530273
+  "NQ=F": 26917.75,
+  "ES=F": 7317.0,
+  "BTC-USD": 48183.78125,
+  "GC=F": 3808.89990234375,
+  "CL=F": 83.55000305175781,
+  "^VIX": 21.40999984741211
  },
  "enviadas": {
   "redondo-ES=F-7750": "2026-10-29T20:38:19.002243+00:00",
@@ -368,7 +368,9 @@
   "btc-put wall-45": "2026-12-05T04:45:17.365801+00:00",
   "redondo-BTC-USD-44000": "2026-12-06T10:57:28.925057+00:00",
   "nivel-BTC-USD-máximo-45845": "2026-12-06T19:04:30.740470+00:00",
-  "nivel-NQ=F-mínimo-26819": "2026-12-07T01:12:42.471505+00:00"
+  "nivel-NQ=F-mínimo-26819": "2026-12-07T01:12:42.471505+00:00",
+  "nivel-BTC-USD-máximo-47245": "2026-12-07T09:50:52.088026+00:00",
+  "redondo-BTC-USD-48000": "2026-12-07T09:50:52.088066+00:00"
  },
  "gamma": {
   "SPY": {
@@ -381,6 +383,20 @@
   }
  },
  "historial": [
+  {
+   "clave": "nivel-BTC-USD-máximo-47245",
+   "titulo": "Bitcoin cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
+   "texto": "Nivel 47,245.13 · precio 48,183.78. Zona de liquidez: ojo con barridas y rupturas falsas.",
+   "prioridad": 3,
+   "hora": "07-dic 05:50"
+  },
+  {
+   "clave": "redondo-BTC-USD-48000",
+   "titulo": "Bitcoin cruzó el número redondo 48,000",
+   "texto": "Precio 48,183.78. En números redondos se juntan órdenes y stops.",
+   "prioridad": 3,
+   "hora": "07-dic 05:50"
+  },
   {
    "clave": "mov-NQ=F-down",
    "titulo": "Nasdaq (NQ) 📉 cae -1.08 % en 1 h",
@@ -716,21 +732,7 @@
    "texto": "Nivel 60,558.73 · precio 61,137.39. Zona de liquidez: ojo con barridas y rupturas falsas.",
    "prioridad": 3,
    "hora": "01-dic 07:52"
-  },
-  {
-   "clave": "redondo-BTC-USD-60000",
-   "titulo": "Bitcoin cruzó el número redondo 60,000",
-   "texto": "Precio 61,137.39. En números redondos se juntan órdenes y stops.",
-   "prioridad": 3,
-   "hora": "01-dic 07:52"
-  },
-  {
-   "clave": "btc-put wall-60",
-   "titulo": "Bitcoin cruzó el put wall (~60,000)",
-   "texto": "Precio 61,154. Nivel de opciones de Deribit donde puede cambiar el comportamiento.",
-   "prioridad": 3,
-   "hora": "01-dic 07:52"
   }
  ],
- "btc_precio": 46086.7
+ "btc_precio": 48185.1
 }
