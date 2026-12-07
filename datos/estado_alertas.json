@@ -1,10 +1,10 @@
 {
  "precios": {
-  "NQ=F": 26937.75,
-  "ES=F": 7305.0,
-  "BTC-USD": 46132.73828125,
-  "GC=F": 3783.300048828125,
-  "CL=F": 83.1500015258789,
+  "NQ=F": 26763.0,
+  "ES=F": 7283.0,
+  "BTC-USD": 46087.01171875,
+  "GC=F": 3813.60009765625,
+  "CL=F": 83.38999938964844,
   "^VIX": 21.649999618530273
  },
  "enviadas": {
@@ -32,7 +32,7 @@
   "redondo-ES=F-7800": "2026-10-16T04:33:25.208786+00:00",
   "nivel-GC=F-máximo-4198": "2026-10-16T18:04:14.423449+00:00",
   "redondo-GC=F-4200": "2026-10-19T00:22:31.401198+00:00",
-  "mov-NQ=F-down": "2026-11-20T20:44:43.117138+00:00",
+  "mov-NQ=F-down": "2026-12-07T01:12:42.471406+00:00",
   "rango-NQ=F-20261016": "2026-10-16T14:08:26.220136+00:00",
   "gamma-SPY-call wall-7775": "2026-10-16T15:21:42.446130+00:00",
   "gamma-SPY-put wall-7775": "2026-10-16T15:21:42.446159+00:00",
@@ -282,7 +282,7 @@
   "rango-ES=F-20261117": "2026-11-17T18:46:18.032837+00:00",
   "rango-NQ=F-20261117": "2026-11-17T18:46:18.032882+00:00",
   "nivel-GC=F-mínimo-3835": "2026-11-18T01:20:28.001126+00:00",
-  "redondo-GC=F-3800": "2026-12-04T23:44:15.062249+00:00",
+  "redondo-GC=F-3800": "2026-12-07T01:12:43.441037+00:00",
   "nivel-BTC-USD-mínimo-63284": "2026-11-19T06:19:15.935095+00:00",
   "evento-FOMC Meeting Minutes-2026-11-18T14:00:00-05:00": "2026-11-18T17:50:57.711671+00:00",
   "mov-NQ=F-up": "2026-11-18T23:58:10.602335+00:00",
@@ -338,7 +338,7 @@
   "btc-call wall-61": "2026-11-27T04:49:54.944591+00:00",
   "redondo-ES=F-7250": "2026-11-27T14:44:51.102899+00:00",
   "mov-GC=F-up": "2026-11-27T14:44:52.148953+00:00",
-  "redondo-ES=F-7300": "2026-11-27T22:59:07.411036+00:00",
+  "redondo-ES=F-7300": "2026-12-07T01:12:42.827379+00:00",
   "nivel-BTC-USD-mínimo-59879": "2026-11-27T22:59:07.635440+00:00",
   "nivel-BTC-USD-mínimo-58896": "2026-11-29T10:50:49.800727+00:00",
   "nivel-BTC-USD-máximo-60198": "2026-11-29T19:01:42.852221+00:00",
@@ -367,7 +367,8 @@
   "btc-put wall-50": "2026-12-04T23:44:19.694974+00:00",
   "btc-put wall-45": "2026-12-05T04:45:17.365801+00:00",
   "redondo-BTC-USD-44000": "2026-12-06T10:57:28.925057+00:00",
-  "nivel-BTC-USD-máximo-45845": "2026-12-06T19:04:30.740470+00:00"
+  "nivel-BTC-USD-máximo-45845": "2026-12-06T19:04:30.740470+00:00",
+  "nivel-NQ=F-mínimo-26819": "2026-12-07T01:12:42.471505+00:00"
  },
  "gamma": {
   "SPY": {
@@ -380,6 +381,34 @@
   }
  },
  "historial": [
+  {
+   "clave": "mov-NQ=F-down",
+   "titulo": "Nasdaq (NQ) 📉 cae -1.08 % en 1 h",
+   "texto": "Precio 26,763.00. Movimiento fuerte: revisa noticias antes de operar.",
+   "prioridad": 4,
+   "hora": "06-dic 21:12"
+  },
+  {
+   "clave": "nivel-NQ=F-mínimo-26819",
+   "titulo": "Nasdaq (NQ) cruzó hacia abajo ⬇️ el mínimo de ayer (PDL)",
+   "texto": "Nivel 26,818.75 · precio 26,763.00. Zona de liquidez: ojo con barridas y rupturas falsas.",
+   "prioridad": 3,
+   "hora": "06-dic 21:12"
+  },
+  {
+   "clave": "redondo-ES=F-7300",
+   "titulo": "S&P 500 (ES) cruzó el número redondo 7,300",
+   "texto": "Precio 7,283.00. En números redondos se juntan órdenes y stops.",
+   "prioridad": 3,
+   "hora": "06-dic 21:12"
+  },
+  {
+   "clave": "redondo-GC=F-3800",
+   "titulo": "Oro cruzó el número redondo 3,800",
+   "texto": "Precio 3,813.60. En números redondos se juntan órdenes y stops.",
+   "prioridad": 3,
+   "hora": "06-dic 21:12"
+  },
   {
    "clave": "nivel-BTC-USD-máximo-45845",
    "titulo": "Bitcoin cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
@@ -701,35 +730,7 @@
    "texto": "Precio 61,154. Nivel de opciones de Deribit donde puede cambiar el comportamiento.",
    "prioridad": 3,
    "hora": "01-dic 07:52"
-  },
-  {
-   "clave": "nivel-ES=F-máximo-7343",
-   "titulo": "S&P 500 (ES) cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
-   "texto": "Nivel 7,343.00 · precio 7,353.75. Zona de liquidez: ojo con barridas y rupturas falsas.",
-   "prioridad": 3,
-   "hora": "30-nov 19:10"
-  },
-  {
-   "clave": "redondo-ES=F-7350",
-   "titulo": "S&P 500 (ES) cruzó el número redondo 7,350",
-   "texto": "Precio 7,353.75. En números redondos se juntan órdenes y stops.",
-   "prioridad": 3,
-   "hora": "30-nov 19:10"
-  },
-  {
-   "clave": "nivel-CL=F-mínimo-83",
-   "titulo": "Petróleo WTI cruzó hacia abajo ⬇️ el mínimo de ayer (PDL)",
-   "texto": "Nivel 82.57 · precio 82.55. Zona de liquidez: ojo con barridas y rupturas falsas.",
-   "prioridad": 3,
-   "hora": "30-nov 19:10"
-  },
-  {
-   "clave": "redondo-BTC-USD-60000",
-   "titulo": "Bitcoin cruzó el número redondo 60,000",
-   "texto": "Precio 59,252.55. En números redondos se juntan órdenes y stops.",
-   "prioridad": 3,
-   "hora": "30-nov 05:54"
   }
  ],
- "btc_precio": 46131.6
+ "btc_precio": 46086.7
 }
