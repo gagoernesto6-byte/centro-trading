@@ -1,11 +1,11 @@
 {
  "precios": {
-  "NQ=F": 26417.5,
-  "ES=F": 7105.25,
-  "BTC-USD": 46839.94921875,
-  "GC=F": 3736.10009765625,
-  "CL=F": 77.13999938964844,
-  "^VIX": 23.56999969482422
+  "NQ=F": 26322.5,
+  "ES=F": 7068.75,
+  "BTC-USD": 47507.2109375,
+  "GC=F": 3743.699951171875,
+  "CL=F": 76.94999694824219,
+  "^VIX": 23.25
  },
  "enviadas": {
   "redondo-ES=F-7750": "2026-10-29T20:38:19.002243+00:00",
@@ -314,7 +314,7 @@
   "btc-put wall-58": "2026-11-21T16:38:15.392204+00:00",
   "btc-put wall-60": "2026-12-02T10:17:53.914844+00:00",
   "redondo-ES=F-7050": "2026-12-11T01:50:25.504554+00:00",
-  "redondo-ES=F-7100": "2026-12-11T17:43:58.336613+00:00",
+  "redondo-ES=F-7100": "2026-12-12T08:57:25.749922+00:00",
   "nivel-NQ=F-máximo-26604": "2026-11-23T23:54:38.116798+00:00",
   "nivel-ES=F-máximo-7217": "2026-11-23T23:54:38.347886+00:00",
   "nivel-CL=F-mínimo-82": "2026-12-11T01:50:26.122796+00:00",
@@ -392,7 +392,8 @@
   "gamma-SPY-call wall-7115": "2026-12-11T17:44:06.781664+00:00",
   "gamma-SPY-put wall-7115": "2026-12-11T17:44:06.781671+00:00",
   "rango-ES=F-20261211": "2026-12-11T17:44:19.269637+00:00",
-  "rango-NQ=F-20261211": "2026-12-11T17:44:19.269664+00:00"
+  "rango-NQ=F-20261211": "2026-12-11T17:44:19.269664+00:00",
+  "nivel-BTC-USD-máximo-47396": "2026-12-12T08:57:25.926790+00:00"
  },
  "gamma": {
   "SPY": {
@@ -405,6 +406,20 @@
   }
  },
  "historial": [
+  {
+   "clave": "redondo-ES=F-7100",
+   "titulo": "S&P 500 (ES) cruzó el número redondo 7,100",
+   "texto": "Precio 7,068.75. En números redondos se juntan órdenes y stops.",
+   "prioridad": 3,
+   "hora": "12-dic 04:57"
+  },
+  {
+   "clave": "nivel-BTC-USD-máximo-47396",
+   "titulo": "Bitcoin cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
+   "texto": "Nivel 47,395.79 · precio 47,507.21. Zona de liquidez: ojo con barridas y rupturas falsas.",
+   "prioridad": 3,
+   "hora": "12-dic 04:57"
+  },
   {
    "clave": "nivel-NQ=F-mínimo-25882",
    "titulo": "Nasdaq (NQ) cruzó hacia arriba ⬆️ el mínimo de ayer (PDL)",
@@ -740,21 +755,7 @@
    "texto": "Nivel 45,844.73 · precio 46,132.74. Zona de liquidez: ojo con barridas y rupturas falsas.",
    "prioridad": 3,
    "hora": "06-dic 15:04"
-  },
-  {
-   "clave": "redondo-BTC-USD-46000",
-   "titulo": "Bitcoin cruzó el número redondo 46,000",
-   "texto": "Precio 46,132.74. En números redondos se juntan órdenes y stops.",
-   "prioridad": 3,
-   "hora": "06-dic 15:04"
-  },
-  {
-   "clave": "redondo-BTC-USD-44000",
-   "titulo": "Bitcoin cruzó el número redondo 44,000",
-   "texto": "Precio 44,912.21. En números redondos se juntan órdenes y stops.",
-   "prioridad": 3,
-   "hora": "06-dic 06:57"
   }
  ],
- "btc_precio": 46841.6
+ "btc_precio": 47508.0
 }
