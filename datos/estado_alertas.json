@@ -1,10 +1,10 @@
 {
  "precios": {
-  "NQ=F": 26322.5,
-  "ES=F": 7068.75,
-  "BTC-USD": 47902.01171875,
-  "GC=F": 3743.699951171875,
-  "CL=F": 77.19999694824219,
+  "NQ=F": 26424.25,
+  "ES=F": 7109.25,
+  "BTC-USD": 47275.98828125,
+  "GC=F": 3722.89990234375,
+  "CL=F": 77.98999786376953,
   "^VIX": 23.25
  },
  "enviadas": {
@@ -314,7 +314,7 @@
   "btc-put wall-58": "2026-11-21T16:38:15.392204+00:00",
   "btc-put wall-60": "2026-12-02T10:17:53.914844+00:00",
   "redondo-ES=F-7050": "2026-12-11T01:50:25.504554+00:00",
-  "redondo-ES=F-7100": "2026-12-12T08:57:25.749922+00:00",
+  "redondo-ES=F-7100": "2026-12-14T05:05:54.997508+00:00",
   "nivel-NQ=F-máximo-26604": "2026-11-23T23:54:38.116798+00:00",
   "nivel-ES=F-máximo-7217": "2026-11-23T23:54:38.347886+00:00",
   "nivel-CL=F-mínimo-82": "2026-12-11T01:50:26.122796+00:00",
@@ -406,6 +406,13 @@
   }
  },
  "historial": [
+  {
+   "clave": "redondo-ES=F-7100",
+   "titulo": "S&P 500 (ES) cruzó el número redondo 7,100",
+   "texto": "Precio 7,109.25. En números redondos se juntan órdenes y stops.",
+   "prioridad": 3,
+   "hora": "14-dic 01:05"
+  },
   {
    "clave": "redondo-ES=F-7100",
    "titulo": "S&P 500 (ES) cruzó el número redondo 7,100",
@@ -748,14 +755,7 @@
    "texto": "Precio 3,813.60. En números redondos se juntan órdenes y stops.",
    "prioridad": 3,
    "hora": "06-dic 21:12"
-  },
-  {
-   "clave": "nivel-BTC-USD-máximo-45845",
-   "titulo": "Bitcoin cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
-   "texto": "Nivel 45,844.73 · precio 46,132.74. Zona de liquidez: ojo con barridas y rupturas falsas.",
-   "prioridad": 3,
-   "hora": "06-dic 15:04"
   }
  ],
- "btc_precio": 47885.1
+ "btc_precio": 47275.4
 }
