@@ -1,10 +1,10 @@
 {
  "precios": {
-  "NQ=F": 26524.5,
-  "ES=F": 7036.75,
-  "BTC-USD": 44189.5,
-  "GC=F": 3678.699951171875,
-  "CL=F": 78.7300033569336,
+  "NQ=F": 26865.5,
+  "ES=F": 7077.75,
+  "BTC-USD": 45005.6796875,
+  "GC=F": 3697.5,
+  "CL=F": 80.0,
   "^VIX": 23.75
  },
  "enviadas": {
@@ -313,13 +313,13 @@
   "redondo-BTC-USD-58000": "2026-11-21T08:50:34.286472+00:00",
   "btc-put wall-58": "2026-11-21T16:38:15.392204+00:00",
   "btc-put wall-60": "2026-12-02T10:17:53.914844+00:00",
-  "redondo-ES=F-7050": "2026-12-15T16:15:24.473437+00:00",
+  "redondo-ES=F-7050": "2026-12-17T06:26:21.743183+00:00",
   "redondo-ES=F-7100": "2026-12-14T22:40:55.659106+00:00",
   "nivel-NQ=F-máximo-26604": "2026-11-23T23:54:38.116798+00:00",
   "nivel-ES=F-máximo-7217": "2026-11-23T23:54:38.347886+00:00",
   "nivel-CL=F-mínimo-82": "2026-12-11T01:50:26.122796+00:00",
   "nivel-CL=F-mínimo-80": "2026-11-24T08:47:41.152410+00:00",
-  "redondo-CL=F-80": "2026-12-11T17:43:59.822078+00:00",
+  "redondo-CL=F-80": "2026-12-17T06:26:22.332078+00:00",
   "nivel-BTC-USD-mínimo-60297": "2026-11-24T19:45:47.670840+00:00",
   "gamma-SPY-put wall-7031": "2026-11-24T19:45:52.560571+00:00",
   "rango-ES=F-20261124": "2026-11-24T19:46:02.508670+00:00",
@@ -404,7 +404,8 @@
   "nivel-GC=F-mínimo-3673": "2026-12-16T18:24:11.629214+00:00",
   "nivel-CL=F-máximo-78": "2026-12-16T18:24:12.010010+00:00",
   "rango-ES=F-20261216": "2026-12-16T18:24:27.552740+00:00",
-  "rango-NQ=F-20261216": "2026-12-16T18:24:27.552815+00:00"
+  "rango-NQ=F-20261216": "2026-12-16T18:24:27.552815+00:00",
+  "nivel-CL=F-máximo-79": "2026-12-17T06:26:22.332036+00:00"
  },
  "gamma": {
   "SPY": {
@@ -417,6 +418,27 @@
   }
  },
  "historial": [
+  {
+   "clave": "redondo-ES=F-7050",
+   "titulo": "S&P 500 (ES) cruzó el número redondo 7,050",
+   "texto": "Precio 7,077.75. En números redondos se juntan órdenes y stops.",
+   "prioridad": 3,
+   "hora": "17-dic 02:26"
+  },
+  {
+   "clave": "nivel-CL=F-máximo-79",
+   "titulo": "Petróleo WTI cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
+   "texto": "Nivel 78.92 · precio 80.00. Zona de liquidez: ojo con barridas y rupturas falsas.",
+   "prioridad": 3,
+   "hora": "17-dic 02:26"
+  },
+  {
+   "clave": "redondo-CL=F-80",
+   "titulo": "Petróleo WTI cruzó el número redondo 80",
+   "texto": "Precio 80.00. En números redondos se juntan órdenes y stops.",
+   "prioridad": 3,
+   "hora": "17-dic 02:26"
+  },
   {
    "clave": "redondo-NQ=F-26500",
    "titulo": "Nasdaq (NQ) cruzó el número redondo 26,500",
@@ -745,28 +767,7 @@
    "texto": "Nivel 48,131.64 · precio 49,725.27. Zona de liquidez: ojo con barridas y rupturas falsas.",
    "prioridad": 3,
    "hora": "09-dic 15:16"
-  },
-  {
-   "clave": "redondo-BTC-USD-48000",
-   "titulo": "Bitcoin cruzó el número redondo 48,000",
-   "texto": "Precio 49,725.27. En números redondos se juntan órdenes y stops.",
-   "prioridad": 3,
-   "hora": "09-dic 15:16"
-  },
-  {
-   "clave": "mov-GC=F-down",
-   "titulo": "Oro 📉 cae -1.09 % en 1 h",
-   "texto": "Precio 3,760.00. Movimiento fuerte: revisa noticias antes de operar.",
-   "prioridad": 4,
-   "hora": "09-dic 15:16"
-  },
-  {
-   "clave": "nivel-GC=F-mínimo-3779",
-   "titulo": "Oro cruzó hacia abajo ⬇️ el mínimo de ayer (PDL)",
-   "texto": "Nivel 3,778.90 · precio 3,760.00. Zona de liquidez: ojo con barridas y rupturas falsas.",
-   "prioridad": 3,
-   "hora": "09-dic 15:16"
   }
  ],
- "btc_precio": 44188.8
+ "btc_precio": 45007.4
 }
