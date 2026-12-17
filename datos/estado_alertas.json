@@ -1,11 +1,11 @@
 {
  "precios": {
-  "NQ=F": 27616.75,
-  "ES=F": 7251.75,
-  "BTC-USD": 46083.80859375,
-  "GC=F": 3730.300048828125,
-  "CL=F": 80.62000274658203,
-  "^VIX": 20.5
+  "NQ=F": 27545.25,
+  "ES=F": 7247.5,
+  "BTC-USD": 45508.98828125,
+  "GC=F": 3714.199951171875,
+  "CL=F": 80.63999938964844,
+  "^VIX": 20.389999389648438
  },
  "enviadas": {
   "redondo-ES=F-7750": "2026-10-29T20:38:19.002243+00:00",
@@ -412,7 +412,8 @@
   "gamma-QQQ-gamma flip-27233": "2026-12-17T18:40:11.395545+00:00",
   "gamma-QQQ-put wall-27408": "2026-12-17T18:40:11.395555+00:00",
   "rango-ES=F-20261217": "2026-12-17T18:40:23.457596+00:00",
-  "rango-NQ=F-20261217": "2026-12-17T18:40:23.457629+00:00"
+  "rango-NQ=F-20261217": "2026-12-17T18:40:23.457629+00:00",
+  "btc-call wall-46": "2026-12-17T22:31:39.043948+00:00"
  },
  "gamma": {
   "SPY": {
@@ -425,6 +426,13 @@
   }
  },
  "historial": [
+  {
+   "clave": "btc-call wall-46",
+   "titulo": "Bitcoin cruzó el call wall (~46,000)",
+   "texto": "Precio 45,562. Nivel de opciones de Deribit donde puede cambiar el comportamiento.",
+   "prioridad": 3,
+   "hora": "17-dic 18:31"
+  },
   {
    "clave": "redondo-NQ=F-27500",
    "titulo": "Nasdaq (NQ) cruzó el número redondo 27,500",
@@ -767,14 +775,7 @@
    "texto": "Precio 7,105. Nivel de opciones donde puede cambiar el comportamiento del precio.",
    "prioridad": 3,
    "hora": "11-dic 13:44"
-  },
-  {
-   "clave": "gamma-SPY-call wall-7115",
-   "titulo": "ES (S&P 500) cruzó el call wall (~7,115)",
-   "texto": "Precio 7,105. Nivel de opciones donde puede cambiar el comportamiento del precio.",
-   "prioridad": 3,
-   "hora": "11-dic 13:44"
   }
  ],
- "btc_precio": 46111.2
+ "btc_precio": 45562.5
 }
