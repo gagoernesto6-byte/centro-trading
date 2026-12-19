@@ -1,10 +1,10 @@
 {
  "precios": {
-  "NQ=F": 28126.0,
-  "ES=F": 7373.0,
-  "BTC-USD": 46706.609375,
-  "GC=F": 3675.10009765625,
-  "CL=F": 81.05000305175781,
+  "NQ=F": 28118.25,
+  "ES=F": 7372.0,
+  "BTC-USD": 47025.83984375,
+  "GC=F": 3677.89990234375,
+  "CL=F": 80.69000244140625,
   "^VIX": 17.389999389648438
  },
  "enviadas": {
@@ -424,7 +424,8 @@
   "gamma-QQQ-call wall-28030": "2026-12-18T18:40:36.971666+00:00",
   "rango-ES=F-20261218": "2026-12-18T18:40:46.489705+00:00",
   "rango-NQ=F-20261218": "2026-12-18T18:40:46.489745+00:00",
-  "nivel-BTC-USD-máximo-46441": "2026-12-19T01:30:26.344425+00:00"
+  "nivel-BTC-USD-máximo-46441": "2026-12-19T01:30:26.344425+00:00",
+  "btc-gamma flip-47": "2026-12-19T06:51:31.519087+00:00"
  },
  "gamma": {
   "SPY": {
@@ -437,6 +438,13 @@
   }
  },
  "historial": [
+  {
+   "clave": "btc-gamma flip-47",
+   "titulo": "Bitcoin cruzó el gamma flip (~46,917)",
+   "texto": "Precio 47,041. Nivel de opciones de Deribit donde puede cambiar el comportamiento.",
+   "prioridad": 3,
+   "hora": "19-dic 02:51"
+  },
   {
    "clave": "nivel-BTC-USD-máximo-46441",
    "titulo": "Bitcoin cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
@@ -779,14 +787,7 @@
    "texto": "Precio 7,016. Nivel de opciones donde puede cambiar el comportamiento del precio.",
    "prioridad": 3,
    "hora": "15-dic 12:15"
-  },
-  {
-   "clave": "gamma-SPY-put wall-7067",
-   "titulo": "ES (S&P 500) cruzó el put wall (~7,067)",
-   "texto": "Precio 7,016. Nivel de opciones donde puede cambiar el comportamiento del precio.",
-   "prioridad": 3,
-   "hora": "15-dic 12:15"
   }
  ],
- "btc_precio": 46662.8
+ "btc_precio": 47040.6
 }
