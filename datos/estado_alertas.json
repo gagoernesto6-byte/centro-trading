@@ -2,7 +2,7 @@
  "precios": {
   "NQ=F": 28118.25,
   "ES=F": 7372.0,
-  "BTC-USD": 46523.41015625,
+  "BTC-USD": 47184.0390625,
   "GC=F": 3677.89990234375,
   "CL=F": 80.69000244140625,
   "^VIX": 17.389999389648438
@@ -265,7 +265,7 @@
   "redondo-BTC-USD-66000": "2026-11-14T18:24:41.547040+00:00",
   "redondo-BTC-USD-64000": "2026-11-18T17:50:54.761966+00:00",
   "btc-put wall-64": "2026-11-18T01:20:32.718975+00:00",
-  "mov-BTC-USD-up": "2026-12-05T13:50:02.473783+00:00",
+  "mov-BTC-USD-up": "2026-12-20T13:49:21.903681+00:00",
   "btc-put wall-65": "2026-11-15T09:27:15.608130+00:00",
   "nivel-GC=F-mínimo-3871": "2026-11-16T07:52:02.662030+00:00",
   "nivel-NQ=F-mínimo-27695": "2026-11-16T18:00:15.877097+00:00",
@@ -438,6 +438,13 @@
   }
  },
  "historial": [
+  {
+   "clave": "mov-BTC-USD-up",
+   "titulo": "Bitcoin 📈 sube +1.53 % en 1 h",
+   "texto": "Precio 47,184.04. Movimiento fuerte: revisa noticias antes de operar.",
+   "prioridad": 4,
+   "hora": "20-dic 09:49"
+  },
   {
    "clave": "btc-gamma flip-47",
    "titulo": "Bitcoin cruzó el gamma flip (~46,917)",
@@ -780,14 +787,7 @@
    "texto": "Nivel 76.78 · precio 76.22. Zona de liquidez: ojo con barridas y rupturas falsas.",
    "prioridad": 3,
    "hora": "15-dic 12:15"
-  },
-  {
-   "clave": "gamma-SPY-call wall-7067",
-   "titulo": "ES (S&P 500) cruzó el call wall (~7,067)",
-   "texto": "Precio 7,016. Nivel de opciones donde puede cambiar el comportamiento del precio.",
-   "prioridad": 3,
-   "hora": "15-dic 12:15"
   }
  ],
- "btc_precio": 46525.9
+ "btc_precio": 47166.8
 }
