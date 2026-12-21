@@ -1,10 +1,10 @@
 {
  "precios": {
-  "NQ=F": 28162.25,
-  "ES=F": 7382.0,
-  "BTC-USD": 46105.48046875,
-  "GC=F": 3701.5,
-  "CL=F": 81.26000213623047,
+  "NQ=F": 28257.5,
+  "ES=F": 7390.75,
+  "BTC-USD": 45875.01171875,
+  "GC=F": 3676.60009765625,
+  "CL=F": 80.79000091552734,
   "^VIX": 17.389999389648438
  },
  "enviadas": {
@@ -362,7 +362,7 @@
   "rango-ES=F-20261204": "2026-12-04T17:00:47.355756+00:00",
   "rango-NQ=F-20261204": "2026-12-04T17:00:47.355795+00:00",
   "nivel-ES=F-mínimo-7316": "2026-12-04T23:44:14.610352+00:00",
-  "redondo-BTC-USD-46000": "2026-12-19T01:30:26.344466+00:00",
+  "redondo-BTC-USD-46000": "2026-12-21T06:25:06.665146+00:00",
   "nivel-GC=F-máximo-3804": "2026-12-04T23:44:15.062194+00:00",
   "btc-put wall-50": "2026-12-04T23:44:19.694974+00:00",
   "btc-put wall-45": "2026-12-18T07:14:50.156623+00:00",
@@ -413,7 +413,7 @@
   "gamma-QQQ-put wall-27408": "2026-12-17T18:40:11.395555+00:00",
   "rango-ES=F-20261217": "2026-12-17T18:40:23.457596+00:00",
   "rango-NQ=F-20261217": "2026-12-17T18:40:23.457629+00:00",
-  "btc-call wall-46": "2026-12-17T22:31:39.043948+00:00",
+  "btc-call wall-46": "2026-12-21T06:25:10.572998+00:00",
   "btc-call wall-45": "2026-12-18T07:14:50.156561+00:00",
   "nivel-NQ=F-máximo-27436": "2026-12-18T13:56:15.498272+00:00",
   "nivel-GC=F-mínimo-3671": "2026-12-18T13:56:16.051949+00:00",
@@ -438,6 +438,20 @@
   }
  },
  "historial": [
+  {
+   "clave": "redondo-BTC-USD-46000",
+   "titulo": "Bitcoin cruzó el número redondo 46,000",
+   "texto": "Precio 45,875.01. En números redondos se juntan órdenes y stops.",
+   "prioridad": 3,
+   "hora": "21-dic 02:25"
+  },
+  {
+   "clave": "btc-call wall-46",
+   "titulo": "Bitcoin cruzó el call wall (~46,000)",
+   "texto": "Precio 45,881. Nivel de opciones de Deribit donde puede cambiar el comportamiento.",
+   "prioridad": 3,
+   "hora": "21-dic 02:25"
+  },
   {
    "clave": "redondo-GC=F-3700",
    "titulo": "Oro cruzó el número redondo 3,700",
@@ -773,21 +787,7 @@
    "texto": "Precio 7,016.25. En números redondos se juntan órdenes y stops.",
    "prioridad": 3,
    "hora": "15-dic 12:15"
-  },
-  {
-   "clave": "nivel-BTC-USD-mínimo-45074",
-   "titulo": "Bitcoin cruzó hacia abajo ⬇️ el mínimo de ayer (PDL)",
-   "texto": "Nivel 45,074.22 · precio 44,848.49. Zona de liquidez: ojo con barridas y rupturas falsas.",
-   "prioridad": 3,
-   "hora": "15-dic 12:15"
-  },
-  {
-   "clave": "redondo-GC=F-3700",
-   "titulo": "Oro cruzó el número redondo 3,700",
-   "texto": "Precio 3,719.10. En números redondos se juntan órdenes y stops.",
-   "prioridad": 3,
-   "hora": "15-dic 12:15"
   }
  ],
- "btc_precio": 46092.4
+ "btc_precio": 45880.8
 }
