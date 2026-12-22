@@ -1,11 +1,11 @@
 {
  "precios": {
-  "NQ=F": 27628.25,
-  "ES=F": 7353.75,
-  "BTC-USD": 45108.8203125,
-  "GC=F": 3604.199951171875,
-  "CL=F": 84.37999725341797,
-  "^VIX": 18.06999969482422
+  "NQ=F": 27882.25,
+  "ES=F": 7390.75,
+  "BTC-USD": 48517.62109375,
+  "GC=F": 3615.800048828125,
+  "CL=F": 84.5199966430664,
+  "^VIX": 17.360000610351562
  },
  "enviadas": {
   "redondo-ES=F-7750": "2026-10-29T20:38:19.002243+00:00",
@@ -370,7 +370,7 @@
   "nivel-BTC-USD-máximo-45845": "2026-12-06T19:04:30.740470+00:00",
   "nivel-NQ=F-mínimo-26819": "2026-12-07T23:38:31.122148+00:00",
   "nivel-BTC-USD-máximo-47245": "2026-12-07T09:50:52.088026+00:00",
-  "redondo-BTC-USD-48000": "2026-12-11T01:50:25.727606+00:00",
+  "redondo-BTC-USD-48000": "2026-12-22T22:48:06.049709+00:00",
   "nivel-ES=F-mínimo-7278": "2026-12-07T23:38:31.329470+00:00",
   "gamma-SPY-gamma flip-7309": "2026-12-08T20:53:42.862788+00:00",
   "gamma-QQQ-gamma flip-26980": "2026-12-08T20:53:42.862824+00:00",
@@ -439,7 +439,8 @@
   "gamma-QQQ-gamma flip-27742": "2026-12-22T17:51:48.965112+00:00",
   "gamma-QQQ-call wall-27818": "2026-12-22T17:51:48.965120+00:00",
   "rango-ES=F-20261222": "2026-12-22T17:51:54.955469+00:00",
-  "rango-NQ=F-20261222": "2026-12-22T17:51:54.955496+00:00"
+  "rango-NQ=F-20261222": "2026-12-22T17:51:54.955496+00:00",
+  "nivel-BTC-USD-máximo-46439": "2026-12-22T22:48:06.049672+00:00"
  },
  "gamma": {
   "SPY": {
@@ -452,6 +453,20 @@
   }
  },
  "historial": [
+  {
+   "clave": "nivel-BTC-USD-máximo-46439",
+   "titulo": "Bitcoin cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
+   "texto": "Nivel 46,439.32 · precio 48,517.62. Zona de liquidez: ojo con barridas y rupturas falsas.",
+   "prioridad": 3,
+   "hora": "22-dic 18:48"
+  },
+  {
+   "clave": "redondo-BTC-USD-48000",
+   "titulo": "Bitcoin cruzó el número redondo 48,000",
+   "texto": "Precio 48,517.62. En números redondos se juntan órdenes y stops.",
+   "prioridad": 3,
+   "hora": "22-dic 18:48"
+  },
   {
    "clave": "nivel-ES=F-mínimo-7354",
    "titulo": "S&P 500 (ES) cruzó hacia abajo ⬇️ el mínimo de ayer (PDL)",
@@ -787,21 +802,7 @@
    "texto": "Ahora los dealers frenan el precio: más probable un día de rango. GEX +3,264.4 M.",
    "prioridad": 4,
    "hora": "17-dic 14:40"
-  },
-  {
-   "clave": "gamma-QQQ-gamma flip-27233",
-   "titulo": "NQ (Nasdaq 100) cruzó el gamma flip (~27,233)",
-   "texto": "Precio 27,618. Nivel de opciones donde puede cambiar el comportamiento del precio.",
-   "prioridad": 3,
-   "hora": "17-dic 14:40"
-  },
-  {
-   "clave": "gamma-QQQ-put wall-27408",
-   "titulo": "NQ (Nasdaq 100) cruzó el put wall (~27,408)",
-   "texto": "Precio 27,618. Nivel de opciones donde puede cambiar el comportamiento del precio.",
-   "prioridad": 3,
-   "hora": "17-dic 14:40"
   }
  ],
- "btc_precio": 45138.7
+ "btc_precio": 48563.9
 }
