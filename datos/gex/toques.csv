@@ -305,3 +305,9 @@ sesion,mercado,pared,nivel,toques,roto
 22-Dec,ES,Call wall,7352.08,1,False
 22-Dec,ES,Put wall,7392.58,2,False
 22-Dec,ES,Gamma flip,7338.29,0,False
+23-Dec,NQ,Call wall,27817.83,1,True
+23-Dec,NQ,Put wall,27402.64,0,False
+23-Dec,NQ,Gamma flip,27741.89,1,True
+23-Dec,ES,Call wall,7352.08,1,False
+23-Dec,ES,Put wall,7392.58,4,False
+23-Dec,ES,Gamma flip,7338.29,0,False
