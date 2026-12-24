@@ -1,10 +1,10 @@
 {
  "precios": {
-  "NQ=F": 28189.25,
-  "ES=F": 7452.25,
-  "BTC-USD": 46939.859375,
-  "GC=F": 3638.39990234375,
-  "CL=F": 81.2300033569336,
+  "NQ=F": 28095.75,
+  "ES=F": 7444.0,
+  "BTC-USD": 47181.3203125,
+  "GC=F": 3637.89990234375,
+  "CL=F": 81.33000183105469,
   "^VIX": 15.680000305175781
  },
  "enviadas": {
@@ -425,7 +425,7 @@
   "rango-ES=F-20261218": "2026-12-18T18:40:46.489705+00:00",
   "rango-NQ=F-20261218": "2026-12-18T18:40:46.489745+00:00",
   "nivel-BTC-USD-máximo-46441": "2026-12-19T01:30:26.344425+00:00",
-  "btc-gamma flip-47": "2026-12-19T06:51:31.519087+00:00",
+  "btc-gamma flip-47": "2026-12-24T02:17:14.696633+00:00",
   "nivel-BTC-USD-mínimo-45712": "2026-12-21T15:57:27.527502+00:00",
   "nivel-GC=F-mínimo-3644": "2026-12-21T15:57:27.806053+00:00",
   "gamma-SPY-put wall-7388": "2026-12-21T15:57:31.359030+00:00",
@@ -460,6 +460,13 @@
   }
  },
  "historial": [
+  {
+   "clave": "btc-gamma flip-47",
+   "titulo": "Bitcoin cruzó el gamma flip (~47,013)",
+   "texto": "Precio 47,176. Nivel de opciones de Deribit donde puede cambiar el comportamiento.",
+   "prioridad": 3,
+   "hora": "23-dic 22:17"
+  },
   {
    "clave": "redondo-NQ=F-28000",
    "titulo": "Nasdaq (NQ) cruzó el número redondo 28,000",
@@ -802,14 +809,7 @@
    "texto": "Nivel 3,671.00 · precio 3,665.70. Zona de liquidez: ojo con barridas y rupturas falsas.",
    "prioridad": 3,
    "hora": "18-dic 09:56"
-  },
-  {
-   "clave": "redondo-GC=F-3700",
-   "titulo": "Oro cruzó el número redondo 3,700",
-   "texto": "Precio 3,688.30. En números redondos se juntan órdenes y stops.",
-   "prioridad": 3,
-   "hora": "18-dic 03:14"
   }
  ],
- "btc_precio": 46948.9
+ "btc_precio": 47175.5
 }
