@@ -1,11 +1,11 @@
 {
  "precios": {
-  "NQ=F": 28335.75,
-  "ES=F": 7488.5,
-  "BTC-USD": 49594.25,
-  "GC=F": 3647.199951171875,
-  "CL=F": 80.80000305175781,
-  "^VIX": 15.029999732971191
+  "NQ=F": 28277.0,
+  "ES=F": 7496.5,
+  "BTC-USD": 48467.48828125,
+  "GC=F": 3644.800048828125,
+  "CL=F": 80.52999877929688,
+  "^VIX": 14.819999694824219
  },
  "enviadas": {
   "redondo-ES=F-7750": "2026-10-29T20:38:19.002243+00:00",
@@ -455,7 +455,8 @@
   "gamma-QQQ-gamma flip-27977": "2026-12-24T16:11:15.571315+00:00",
   "gamma-QQQ-put wall-28217": "2026-12-24T16:11:15.571342+00:00",
   "rango-ES=F-20261224": "2026-12-24T16:11:25.692685+00:00",
-  "rango-NQ=F-20261224": "2026-12-24T16:11:25.692720+00:00"
+  "rango-NQ=F-20261224": "2026-12-24T16:11:25.692720+00:00",
+  "nivel-CL=F-mínimo-81": "2026-12-24T21:18:19.392728+00:00"
  },
  "gamma": {
   "SPY": {
@@ -468,6 +469,13 @@
   }
  },
  "historial": [
+  {
+   "clave": "nivel-CL=F-mínimo-81",
+   "titulo": "Petróleo WTI cruzó hacia abajo ⬇️ el mínimo de ayer (PDL)",
+   "texto": "Nivel 80.63 · precio 80.53. Zona de liquidez: ojo con barridas y rupturas falsas.",
+   "prioridad": 3,
+   "hora": "24-dic 17:18"
+  },
   {
    "clave": "nivel-NQ=F-máximo-28205",
    "titulo": "Nasdaq (NQ) cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
@@ -810,14 +818,7 @@
    "texto": "Precio 7,361.75. En números redondos se juntan órdenes y stops.",
    "prioridad": 3,
    "hora": "18-dic 14:40"
-  },
-  {
-   "clave": "gamma-SPY-gamma flip-7312",
-   "titulo": "ES (S&P 500) cruzó el gamma flip (~7,312)",
-   "texto": "Precio 7,362. Nivel de opciones donde puede cambiar el comportamiento del precio.",
-   "prioridad": 3,
-   "hora": "18-dic 14:40"
   }
  ],
- "btc_precio": 49559.7
+ "btc_precio": 48453.6
 }
