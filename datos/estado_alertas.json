@@ -2,7 +2,7 @@
  "precios": {
   "NQ=F": 28277.0,
   "ES=F": 7496.5,
-  "BTC-USD": 48957.6015625,
+  "BTC-USD": 49293.80859375,
   "GC=F": 3644.800048828125,
   "CL=F": 80.52999877929688,
   "^VIX": 14.819999694824219
@@ -459,7 +459,8 @@
   "nivel-CL=F-mínimo-81": "2026-12-24T21:18:19.392728+00:00",
   "nivel-BTC-USD-máximo-49911": "2026-12-25T07:56:14.025504+00:00",
   "redondo-BTC-USD-50000": "2026-12-25T07:56:14.025543+00:00",
-  "btc-gamma flip-50": "2026-12-25T07:56:18.516712+00:00"
+  "btc-gamma flip-50": "2026-12-25T07:56:18.516712+00:00",
+  "nivel-BTC-USD-mínimo-49086": "2026-12-26T13:45:29.990479+00:00"
  },
  "gamma": {
   "SPY": {
@@ -472,6 +473,13 @@
   }
  },
  "historial": [
+  {
+   "clave": "nivel-BTC-USD-mínimo-49086",
+   "titulo": "Bitcoin cruzó hacia arriba ⬆️ el mínimo de ayer (PDL)",
+   "texto": "Nivel 49,085.50 · precio 49,293.81. Zona de liquidez: ojo con barridas y rupturas falsas.",
+   "prioridad": 3,
+   "hora": "26-dic 09:45"
+  },
   {
    "clave": "nivel-BTC-USD-máximo-49911",
    "titulo": "Bitcoin cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
@@ -814,14 +822,7 @@
    "texto": "Precio 47,041. Nivel de opciones de Deribit donde puede cambiar el comportamiento.",
    "prioridad": 3,
    "hora": "19-dic 02:51"
-  },
-  {
-   "clave": "nivel-BTC-USD-máximo-46441",
-   "titulo": "Bitcoin cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
-   "texto": "Nivel 46,440.79 · precio 46,706.61. Zona de liquidez: ojo con barridas y rupturas falsas.",
-   "prioridad": 3,
-   "hora": "18-dic 21:30"
   }
  ],
- "btc_precio": 48957.1
+ "btc_precio": 49294.0
 }
