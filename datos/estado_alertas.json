@@ -1,8 +1,8 @@
 {
  "precios": {
   "NQ=F": 28277.0,
-  "ES=F": 7496.5,
-  "BTC-USD": 49785.01953125,
+  "ES=F": 7496.75,
+  "BTC-USD": 50169.359375,
   "GC=F": 3644.800048828125,
   "CL=F": 80.52999877929688,
   "^VIX": 14.819999694824219
@@ -364,7 +364,7 @@
   "nivel-ES=F-mínimo-7316": "2026-12-04T23:44:14.610352+00:00",
   "redondo-BTC-USD-46000": "2026-12-21T06:25:06.665146+00:00",
   "nivel-GC=F-máximo-3804": "2026-12-04T23:44:15.062194+00:00",
-  "btc-put wall-50": "2026-12-04T23:44:19.694974+00:00",
+  "btc-put wall-50": "2026-12-27T19:47:49.499623+00:00",
   "btc-put wall-45": "2026-12-18T07:14:50.156623+00:00",
   "redondo-BTC-USD-44000": "2026-12-18T13:56:15.886001+00:00",
   "nivel-BTC-USD-máximo-45845": "2026-12-06T19:04:30.740470+00:00",
@@ -458,9 +458,11 @@
   "rango-NQ=F-20261224": "2026-12-24T16:11:25.692720+00:00",
   "nivel-CL=F-mínimo-81": "2026-12-24T21:18:19.392728+00:00",
   "nivel-BTC-USD-máximo-49911": "2026-12-25T07:56:14.025504+00:00",
-  "redondo-BTC-USD-50000": "2026-12-25T07:56:14.025543+00:00",
+  "redondo-BTC-USD-50000": "2026-12-27T19:47:45.099025+00:00",
   "btc-gamma flip-50": "2026-12-25T07:56:18.516712+00:00",
-  "nivel-BTC-USD-mínimo-49086": "2026-12-26T13:45:29.990479+00:00"
+  "nivel-BTC-USD-mínimo-49086": "2026-12-26T13:45:29.990479+00:00",
+  "nivel-BTC-USD-máximo-50077": "2026-12-27T19:47:45.098979+00:00",
+  "btc-call wall-50": "2026-12-27T19:47:49.499564+00:00"
  },
  "gamma": {
   "SPY": {
@@ -473,6 +475,34 @@
   }
  },
  "historial": [
+  {
+   "clave": "nivel-BTC-USD-máximo-50077",
+   "titulo": "Bitcoin cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
+   "texto": "Nivel 50,077.01 · precio 50,169.36. Zona de liquidez: ojo con barridas y rupturas falsas.",
+   "prioridad": 3,
+   "hora": "27-dic 15:47"
+  },
+  {
+   "clave": "redondo-BTC-USD-50000",
+   "titulo": "Bitcoin cruzó el número redondo 50,000",
+   "texto": "Precio 50,169.36. En números redondos se juntan órdenes y stops.",
+   "prioridad": 3,
+   "hora": "27-dic 15:47"
+  },
+  {
+   "clave": "btc-call wall-50",
+   "titulo": "Bitcoin cruzó el call wall (~50,000)",
+   "texto": "Precio 50,168. Nivel de opciones de Deribit donde puede cambiar el comportamiento.",
+   "prioridad": 3,
+   "hora": "27-dic 15:47"
+  },
+  {
+   "clave": "btc-put wall-50",
+   "titulo": "Bitcoin cruzó el put wall (~50,000)",
+   "texto": "Precio 50,168. Nivel de opciones de Deribit donde puede cambiar el comportamiento.",
+   "prioridad": 3,
+   "hora": "27-dic 15:47"
+  },
   {
    "clave": "nivel-BTC-USD-mínimo-49086",
    "titulo": "Bitcoin cruzó hacia arriba ⬆️ el mínimo de ayer (PDL)",
@@ -794,35 +824,7 @@
    "texto": "Precio 45,875.01. En números redondos se juntan órdenes y stops.",
    "prioridad": 3,
    "hora": "21-dic 02:25"
-  },
-  {
-   "clave": "btc-call wall-46",
-   "titulo": "Bitcoin cruzó el call wall (~46,000)",
-   "texto": "Precio 45,881. Nivel de opciones de Deribit donde puede cambiar el comportamiento.",
-   "prioridad": 3,
-   "hora": "21-dic 02:25"
-  },
-  {
-   "clave": "redondo-GC=F-3700",
-   "titulo": "Oro cruzó el número redondo 3,700",
-   "texto": "Precio 3,701.50. En números redondos se juntan órdenes y stops.",
-   "prioridad": 3,
-   "hora": "20-dic 20:44"
-  },
-  {
-   "clave": "mov-BTC-USD-up",
-   "titulo": "Bitcoin 📈 sube +1.53 % en 1 h",
-   "texto": "Precio 47,184.04. Movimiento fuerte: revisa noticias antes de operar.",
-   "prioridad": 4,
-   "hora": "20-dic 09:49"
-  },
-  {
-   "clave": "btc-gamma flip-47",
-   "titulo": "Bitcoin cruzó el gamma flip (~46,917)",
-   "texto": "Precio 47,041. Nivel de opciones de Deribit donde puede cambiar el comportamiento.",
-   "prioridad": 3,
-   "hora": "19-dic 02:51"
   }
  ],
- "btc_precio": 49780.6
+ "btc_precio": 50168.5
 }
