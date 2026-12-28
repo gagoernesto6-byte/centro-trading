@@ -1,10 +1,10 @@
 {
  "precios": {
-  "NQ=F": 28184.5,
-  "ES=F": 7480.5,
-  "BTC-USD": 49129.171875,
-  "GC=F": 3649.89990234375,
-  "CL=F": 80.5999984741211,
+  "NQ=F": 28078.75,
+  "ES=F": 7469.5,
+  "BTC-USD": 48420.8515625,
+  "GC=F": 3609.800048828125,
+  "CL=F": 81.0199966430664,
   "^VIX": 14.819999694824219
  },
  "enviadas": {
@@ -462,7 +462,10 @@
   "btc-gamma flip-50": "2026-12-25T07:56:18.516712+00:00",
   "nivel-BTC-USD-mínimo-49086": "2026-12-26T13:45:29.990479+00:00",
   "nivel-BTC-USD-máximo-50077": "2026-12-27T19:47:45.098979+00:00",
-  "btc-call wall-50": "2026-12-27T19:47:49.499564+00:00"
+  "btc-call wall-50": "2026-12-27T19:47:49.499564+00:00",
+  "nivel-BTC-USD-mínimo-48648": "2026-12-28T03:06:26.142107+00:00",
+  "nivel-GC=F-mínimo-3621": "2026-12-28T03:06:26.387357+00:00",
+  "btc-gamma flip-49": "2026-12-28T03:06:30.439259+00:00"
  },
  "gamma": {
   "SPY": {
@@ -475,6 +478,27 @@
   }
  },
  "historial": [
+  {
+   "clave": "nivel-BTC-USD-mínimo-48648",
+   "titulo": "Bitcoin cruzó hacia abajo ⬇️ el mínimo de ayer (PDL)",
+   "texto": "Nivel 48,647.77 · precio 48,420.85. Zona de liquidez: ojo con barridas y rupturas falsas.",
+   "prioridad": 3,
+   "hora": "27-dic 23:06"
+  },
+  {
+   "clave": "nivel-GC=F-mínimo-3621",
+   "titulo": "Oro cruzó hacia abajo ⬇️ el mínimo de ayer (PDL)",
+   "texto": "Nivel 3,621.40 · precio 3,609.80. Zona de liquidez: ojo con barridas y rupturas falsas.",
+   "prioridad": 3,
+   "hora": "27-dic 23:06"
+  },
+  {
+   "clave": "btc-gamma flip-49",
+   "titulo": "Bitcoin cruzó el gamma flip (~48,658)",
+   "texto": "Precio 48,430. Nivel de opciones de Deribit donde puede cambiar el comportamiento.",
+   "prioridad": 3,
+   "hora": "27-dic 23:06"
+  },
   {
    "clave": "nivel-BTC-USD-máximo-50077",
    "titulo": "Bitcoin cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
@@ -803,28 +827,7 @@
    "texto": "Precio 7,417. Nivel de opciones donde puede cambiar el comportamiento del precio.",
    "prioridad": 3,
    "hora": "21-dic 11:57"
-  },
-  {
-   "clave": "rango-ES=F-20261221",
-   "titulo": "ES (S&P 500) se salió del rango esperado (±29 pts)",
-   "texto": "Va +203 pts desde el cierre de ayer. Movimiento más grande de lo que esperaban las opciones.",
-   "prioridad": 4,
-   "hora": "21-dic 11:57"
-  },
-  {
-   "clave": "rango-NQ=F-20261221",
-   "titulo": "NQ (Nasdaq 100) se salió del rango esperado (±138 pts)",
-   "texto": "Va +719 pts desde el cierre de ayer. Movimiento más grande de lo que esperaban las opciones.",
-   "prioridad": 4,
-   "hora": "21-dic 11:57"
-  },
-  {
-   "clave": "redondo-BTC-USD-46000",
-   "titulo": "Bitcoin cruzó el número redondo 46,000",
-   "texto": "Precio 45,875.01. En números redondos se juntan órdenes y stops.",
-   "prioridad": 3,
-   "hora": "21-dic 02:25"
   }
  ],
- "btc_precio": 49141.5
+ "btc_precio": 48429.8
 }
