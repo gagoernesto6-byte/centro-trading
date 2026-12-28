@@ -1,11 +1,11 @@
 {
  "precios": {
-  "NQ=F": 28078.75,
-  "ES=F": 7469.5,
-  "BTC-USD": 48420.8515625,
-  "GC=F": 3609.800048828125,
-  "CL=F": 81.0199966430664,
-  "^VIX": 14.819999694824219
+  "NQ=F": 28006.25,
+  "ES=F": 7454.5,
+  "BTC-USD": 48309.9296875,
+  "GC=F": 3612.5,
+  "CL=F": 81.11000061035156,
+  "^VIX": 17.149999618530273
  },
  "enviadas": {
   "redondo-ES=F-7750": "2026-10-29T20:38:19.002243+00:00",
@@ -465,7 +465,8 @@
   "btc-call wall-50": "2026-12-27T19:47:49.499564+00:00",
   "nivel-BTC-USD-mínimo-48648": "2026-12-28T03:06:26.142107+00:00",
   "nivel-GC=F-mínimo-3621": "2026-12-28T03:06:26.387357+00:00",
-  "btc-gamma flip-49": "2026-12-28T03:06:30.439259+00:00"
+  "btc-gamma flip-49": "2026-12-28T03:06:30.439259+00:00",
+  "nivel-NQ=F-mínimo-28058": "2026-12-28T11:30:56.984337+00:00"
  },
  "gamma": {
   "SPY": {
@@ -478,6 +479,13 @@
   }
  },
  "historial": [
+  {
+   "clave": "nivel-NQ=F-mínimo-28058",
+   "titulo": "Nasdaq (NQ) cruzó hacia abajo ⬇️ el mínimo de ayer (PDL)",
+   "texto": "Nivel 28,057.75 · precio 28,006.25. Zona de liquidez: ojo con barridas y rupturas falsas.",
+   "prioridad": 3,
+   "hora": "28-dic 07:30"
+  },
   {
    "clave": "nivel-BTC-USD-mínimo-48648",
    "titulo": "Bitcoin cruzó hacia abajo ⬇️ el mínimo de ayer (PDL)",
@@ -820,14 +828,7 @@
    "texto": "Nivel 3,644.20 · precio 3,641.20. Zona de liquidez: ojo con barridas y rupturas falsas.",
    "prioridad": 3,
    "hora": "21-dic 11:57"
-  },
-  {
-   "clave": "gamma-SPY-put wall-7388",
-   "titulo": "ES (S&P 500) cruzó el put wall (~7,388)",
-   "texto": "Precio 7,417. Nivel de opciones donde puede cambiar el comportamiento del precio.",
-   "prioridad": 3,
-   "hora": "21-dic 11:57"
   }
  ],
- "btc_precio": 48429.8
+ "btc_precio": 48324.8
 }
