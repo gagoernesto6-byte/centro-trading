@@ -1,11 +1,11 @@
 {
  "precios": {
-  "NQ=F": 28085.5,
-  "ES=F": 7470.25,
-  "BTC-USD": 48314.8515625,
-  "GC=F": 3603.0,
-  "CL=F": 79.9800033569336,
-  "^VIX": 16.049999237060547
+  "NQ=F": 27995.25,
+  "ES=F": 7450.5,
+  "BTC-USD": 47903.390625,
+  "GC=F": 3555.0,
+  "CL=F": 78.87999725341797,
+  "^VIX": 15.619999885559082
  },
  "enviadas": {
   "redondo-ES=F-7750": "2026-10-29T20:38:19.002243+00:00",
@@ -21,7 +21,7 @@
   "nivel-CL=F-máximo-96": "2026-10-15T16:54:00.529142+00:00",
   "redondo-CL=F-95": "2026-10-15T16:54:00.529204+00:00",
   "gamma-regimen-SPY-False": "2026-10-22T15:57:55.245970+00:00",
-  "gamma-regimen-QQQ-False": "2026-12-22T17:51:48.965099+00:00",
+  "gamma-regimen-QQQ-False": "2026-12-29T20:07:23.685712+00:00",
   "nivel-NQ=F-mínimo-30078": "2026-10-15T20:19:03.337186+00:00",
   "redondo-NQ=F-30000": "2026-10-16T14:08:15.091443+00:00",
   "redondo-BTC-USD-82000": "2026-10-22T11:18:24.797902+00:00",
@@ -189,7 +189,7 @@
   "rango-NQ=F-20261103": "2026-11-03T16:36:57.764929+00:00",
   "btc-gamma flip-77": "2026-11-05T18:12:54.985069+00:00",
   "nivel-NQ=F-mínimo-28102": "2026-11-04T02:08:58.083354+00:00",
-  "redondo-NQ=F-28000": "2026-12-23T21:50:52.186460+00:00",
+  "redondo-NQ=F-28000": "2026-12-29T20:07:16.486421+00:00",
   "redondo-ES=F-7550": "2026-11-10T20:23:22.755781+00:00",
   "nivel-NQ=F-mínimo-28038": "2026-11-04T09:13:31.702083+00:00",
   "nivel-ES=F-mínimo-7546": "2026-11-04T09:13:31.907302+00:00",
@@ -295,7 +295,7 @@
   "redondo-ES=F-7200": "2026-11-26T04:10:08.666942+00:00",
   "btc-put wall-63": "2026-11-19T22:57:05.462793+00:00",
   "redondo-NQ=F-26500": "2026-12-17T00:30:14.213590+00:00",
-  "redondo-GC=F-3600": "2026-11-25T22:10:23.862488+00:00",
+  "redondo-GC=F-3600": "2026-12-29T20:07:17.804941+00:00",
   "nivel-NQ=F-mínimo-26436": "2026-11-20T12:33:50.509840+00:00",
   "nivel-ES=F-mínimo-7168": "2026-11-20T12:33:50.767960+00:00",
   "redondo-ES=F-7150": "2026-11-25T22:10:23.439806+00:00",
@@ -370,7 +370,7 @@
   "nivel-BTC-USD-máximo-45845": "2026-12-06T19:04:30.740470+00:00",
   "nivel-NQ=F-mínimo-26819": "2026-12-07T23:38:31.122148+00:00",
   "nivel-BTC-USD-máximo-47245": "2026-12-07T09:50:52.088026+00:00",
-  "redondo-BTC-USD-48000": "2026-12-24T08:57:56.824581+00:00",
+  "redondo-BTC-USD-48000": "2026-12-29T20:07:17.369614+00:00",
   "nivel-ES=F-mínimo-7278": "2026-12-07T23:38:31.329470+00:00",
   "gamma-SPY-gamma flip-7309": "2026-12-08T20:53:42.862788+00:00",
   "gamma-QQQ-gamma flip-26980": "2026-12-08T20:53:42.862824+00:00",
@@ -441,7 +441,7 @@
   "rango-ES=F-20261222": "2026-12-22T17:51:54.955469+00:00",
   "rango-NQ=F-20261222": "2026-12-22T17:51:54.955496+00:00",
   "nivel-BTC-USD-máximo-46439": "2026-12-22T22:48:06.049672+00:00",
-  "btc-gamma flip-48": "2026-12-23T02:58:15.207425+00:00",
+  "btc-gamma flip-48": "2026-12-29T20:07:35.958792+00:00",
   "gamma-SPY-gamma flip-7366": "2026-12-23T16:52:53.532661+00:00",
   "gamma-QQQ-gamma flip-27841": "2026-12-23T16:52:53.532712+00:00",
   "gamma-QQQ-call wall-27878": "2026-12-23T16:52:53.532722+00:00",
@@ -467,19 +467,110 @@
   "nivel-GC=F-mínimo-3621": "2026-12-29T04:01:51.533749+00:00",
   "btc-gamma flip-49": "2026-12-28T03:06:30.439259+00:00",
   "nivel-NQ=F-mínimo-28058": "2026-12-28T11:30:56.984337+00:00",
-  "nivel-BTC-USD-mínimo-48912": "2026-12-29T04:01:51.301334+00:00"
+  "nivel-BTC-USD-mínimo-48912": "2026-12-29T04:01:51.301334+00:00",
+  "nivel-GC=F-mínimo-3594": "2026-12-29T20:07:17.804904+00:00",
+  "nivel-CL=F-mínimo-79": "2026-12-29T20:07:18.194908+00:00",
+  "gamma-QQQ-gamma flip-27997": "2026-12-29T20:07:23.685735+00:00",
+  "gamma-QQQ-call wall-28227": "2026-12-29T20:07:23.685743+00:00",
+  "gamma-QQQ-put wall-28020": "2026-12-29T20:07:23.685749+00:00",
+  "rango-ES=F-20261229": "2026-12-29T20:07:35.958737+00:00",
+  "rango-NQ=F-20261229": "2026-12-29T20:07:35.958770+00:00"
  },
  "gamma": {
   "SPY": {
    "positivo": true,
-   "precio": 7496.5
+   "precio": 7450.5
   },
   "QQQ": {
-   "positivo": true,
-   "precio": 28277.0
+   "positivo": false,
+   "precio": 27995.25
   }
  },
  "historial": [
+  {
+   "clave": "redondo-NQ=F-28000",
+   "titulo": "Nasdaq (NQ) cruzó el número redondo 28,000",
+   "texto": "Precio 27,995.25. En números redondos se juntan órdenes y stops.",
+   "prioridad": 3,
+   "hora": "29-dic 16:07"
+  },
+  {
+   "clave": "redondo-BTC-USD-48000",
+   "titulo": "Bitcoin cruzó el número redondo 48,000",
+   "texto": "Precio 47,903.39. En números redondos se juntan órdenes y stops.",
+   "prioridad": 3,
+   "hora": "29-dic 16:07"
+  },
+  {
+   "clave": "nivel-GC=F-mínimo-3594",
+   "titulo": "Oro cruzó hacia abajo ⬇️ el mínimo de ayer (PDL)",
+   "texto": "Nivel 3,594.10 · precio 3,555.00. Zona de liquidez: ojo con barridas y rupturas falsas.",
+   "prioridad": 3,
+   "hora": "29-dic 16:07"
+  },
+  {
+   "clave": "redondo-GC=F-3600",
+   "titulo": "Oro cruzó el número redondo 3,600",
+   "texto": "Precio 3,555.00. En números redondos se juntan órdenes y stops.",
+   "prioridad": 3,
+   "hora": "29-dic 16:07"
+  },
+  {
+   "clave": "nivel-CL=F-mínimo-79",
+   "titulo": "Petróleo WTI cruzó hacia abajo ⬇️ el mínimo de ayer (PDL)",
+   "texto": "Nivel 79.35 · precio 78.88. Zona de liquidez: ojo con barridas y rupturas falsas.",
+   "prioridad": 3,
+   "hora": "29-dic 16:07"
+  },
+  {
+   "clave": "gamma-regimen-QQQ-False",
+   "titulo": "Gamma de NQ (Nasdaq 100) cambió a NEGATIVO",
+   "texto": "Ahora los dealers aceleran el precio: más probables movimientos fuertes. GEX -48.1 M.",
+   "prioridad": 4,
+   "hora": "29-dic 16:07"
+  },
+  {
+   "clave": "gamma-QQQ-gamma flip-27997",
+   "titulo": "NQ (Nasdaq 100) cruzó el gamma flip (~27,997)",
+   "texto": "Precio 27,995. Nivel de opciones donde puede cambiar el comportamiento del precio.",
+   "prioridad": 3,
+   "hora": "29-dic 16:07"
+  },
+  {
+   "clave": "gamma-QQQ-call wall-28227",
+   "titulo": "NQ (Nasdaq 100) cruzó el call wall (~28,227)",
+   "texto": "Precio 27,995. Nivel de opciones donde puede cambiar el comportamiento del precio.",
+   "prioridad": 3,
+   "hora": "29-dic 16:07"
+  },
+  {
+   "clave": "gamma-QQQ-put wall-28020",
+   "titulo": "NQ (Nasdaq 100) cruzó el put wall (~28,020)",
+   "texto": "Precio 27,995. Nivel de opciones donde puede cambiar el comportamiento del precio.",
+   "prioridad": 3,
+   "hora": "29-dic 16:07"
+  },
+  {
+   "clave": "rango-ES=F-20261229",
+   "titulo": "ES (S&P 500) se salió del rango esperado (±9 pts)",
+   "texto": "Va -30 pts desde el cierre de ayer. Movimiento más grande de lo que esperaban las opciones.",
+   "prioridad": 4,
+   "hora": "29-dic 16:07"
+  },
+  {
+   "clave": "rango-NQ=F-20261229",
+   "titulo": "NQ (Nasdaq 100) se salió del rango esperado (±52 pts)",
+   "texto": "Va -189 pts desde el cierre de ayer. Movimiento más grande de lo que esperaban las opciones.",
+   "prioridad": 4,
+   "hora": "29-dic 16:07"
+  },
+  {
+   "clave": "btc-gamma flip-48",
+   "titulo": "Bitcoin cruzó el gamma flip (~48,291)",
+   "texto": "Precio 47,912. Nivel de opciones de Deribit donde puede cambiar el comportamiento.",
+   "prioridad": 3,
+   "hora": "29-dic 16:07"
+  },
   {
    "clave": "redondo-CL=F-80",
    "titulo": "Petróleo WTI cruzó el número redondo 80",
@@ -745,91 +836,7 @@
    "texto": "Nivel 46,439.32 · precio 48,517.62. Zona de liquidez: ojo con barridas y rupturas falsas.",
    "prioridad": 3,
    "hora": "22-dic 18:48"
-  },
-  {
-   "clave": "redondo-BTC-USD-48000",
-   "titulo": "Bitcoin cruzó el número redondo 48,000",
-   "texto": "Precio 48,517.62. En números redondos se juntan órdenes y stops.",
-   "prioridad": 3,
-   "hora": "22-dic 18:48"
-  },
-  {
-   "clave": "nivel-ES=F-mínimo-7354",
-   "titulo": "S&P 500 (ES) cruzó hacia abajo ⬇️ el mínimo de ayer (PDL)",
-   "texto": "Nivel 7,354.50 · precio 7,353.75. Zona de liquidez: ojo con barridas y rupturas falsas.",
-   "prioridad": 3,
-   "hora": "22-dic 13:51"
-  },
-  {
-   "clave": "nivel-CL=F-máximo-83",
-   "titulo": "Petróleo WTI cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
-   "texto": "Nivel 82.73 · precio 84.38. Zona de liquidez: ojo con barridas y rupturas falsas.",
-   "prioridad": 3,
-   "hora": "22-dic 13:51"
-  },
-  {
-   "clave": "gamma-SPY-put wall-7393",
-   "titulo": "ES (S&P 500) cruzó el put wall (~7,393)",
-   "texto": "Precio 7,354. Nivel de opciones donde puede cambiar el comportamiento del precio.",
-   "prioridad": 3,
-   "hora": "22-dic 13:51"
-  },
-  {
-   "clave": "gamma-regimen-QQQ-False",
-   "titulo": "Gamma de NQ (Nasdaq 100) cambió a NEGATIVO",
-   "texto": "Ahora los dealers aceleran el precio: más probables movimientos fuertes. GEX -1,060.7 M.",
-   "prioridad": 4,
-   "hora": "22-dic 13:51"
-  },
-  {
-   "clave": "gamma-QQQ-gamma flip-27742",
-   "titulo": "NQ (Nasdaq 100) cruzó el gamma flip (~27,742)",
-   "texto": "Precio 27,628. Nivel de opciones donde puede cambiar el comportamiento del precio.",
-   "prioridad": 3,
-   "hora": "22-dic 13:51"
-  },
-  {
-   "clave": "gamma-QQQ-call wall-27818",
-   "titulo": "NQ (Nasdaq 100) cruzó el call wall (~27,818)",
-   "texto": "Precio 27,628. Nivel de opciones donde puede cambiar el comportamiento del precio.",
-   "prioridad": 3,
-   "hora": "22-dic 13:51"
-  },
-  {
-   "clave": "rango-ES=F-20261222",
-   "titulo": "ES (S&P 500) se salió del rango esperado (±19 pts)",
-   "texto": "Va -61 pts desde el cierre de ayer. Movimiento más grande de lo que esperaban las opciones.",
-   "prioridad": 4,
-   "hora": "22-dic 13:51"
-  },
-  {
-   "clave": "rango-NQ=F-20261222",
-   "titulo": "NQ (Nasdaq 100) se salió del rango esperado (±116 pts)",
-   "texto": "Va -550 pts desde el cierre de ayer. Movimiento más grande de lo que esperaban las opciones.",
-   "prioridad": 4,
-   "hora": "22-dic 13:51"
-  },
-  {
-   "clave": "nivel-NQ=F-mínimo-27972",
-   "titulo": "Nasdaq (NQ) cruzó hacia abajo ⬇️ el mínimo de ayer (PDL)",
-   "texto": "Nivel 27,972.50 · precio 27,876.75. Zona de liquidez: ojo con barridas y rupturas falsas.",
-   "prioridad": 3,
-   "hora": "22-dic 06:49"
-  },
-  {
-   "clave": "redondo-NQ=F-28000",
-   "titulo": "Nasdaq (NQ) cruzó el número redondo 28,000",
-   "texto": "Precio 27,876.75. En números redondos se juntan órdenes y stops.",
-   "prioridad": 3,
-   "hora": "22-dic 06:49"
-  },
-  {
-   "clave": "redondo-ES=F-7400",
-   "titulo": "S&P 500 (ES) cruzó el número redondo 7,400",
-   "texto": "Precio 7,391.75. En números redondos se juntan órdenes y stops.",
-   "prioridad": 3,
-   "hora": "22-dic 06:49"
   }
  ],
- "btc_precio": 48317.9
+ "btc_precio": 47912.0
 }
