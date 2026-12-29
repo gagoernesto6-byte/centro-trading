@@ -1,11 +1,11 @@
 {
  "precios": {
-  "NQ=F": 28238.5,
-  "ES=F": 7482.75,
-  "BTC-USD": 49058.46875,
-  "GC=F": 3628.39990234375,
-  "CL=F": 80.83999633789062,
-  "^VIX": 15.430000305175781
+  "NQ=F": 28085.5,
+  "ES=F": 7470.25,
+  "BTC-USD": 48314.8515625,
+  "GC=F": 3603.0,
+  "CL=F": 79.9800033569336,
+  "^VIX": 16.049999237060547
  },
  "enviadas": {
   "redondo-ES=F-7750": "2026-10-29T20:38:19.002243+00:00",
@@ -319,7 +319,7 @@
   "nivel-ES=F-máximo-7217": "2026-11-23T23:54:38.347886+00:00",
   "nivel-CL=F-mínimo-82": "2026-12-11T01:50:26.122796+00:00",
   "nivel-CL=F-mínimo-80": "2026-12-28T21:39:55.405644+00:00",
-  "redondo-CL=F-80": "2026-12-17T06:26:22.332078+00:00",
+  "redondo-CL=F-80": "2026-12-29T12:18:01.982565+00:00",
   "nivel-BTC-USD-mínimo-60297": "2026-11-24T19:45:47.670840+00:00",
   "gamma-SPY-put wall-7031": "2026-11-24T19:45:52.560571+00:00",
   "rango-ES=F-20261124": "2026-11-24T19:46:02.508670+00:00",
@@ -480,6 +480,13 @@
   }
  },
  "historial": [
+  {
+   "clave": "redondo-CL=F-80",
+   "titulo": "Petróleo WTI cruzó el número redondo 80",
+   "texto": "Precio 79.98. En números redondos se juntan órdenes y stops.",
+   "prioridad": 3,
+   "hora": "29-dic 08:18"
+  },
   {
    "clave": "nivel-BTC-USD-mínimo-48912",
    "titulo": "Bitcoin cruzó hacia arriba ⬆️ el mínimo de ayer (PDL)",
@@ -822,14 +829,7 @@
    "texto": "Precio 7,391.75. En números redondos se juntan órdenes y stops.",
    "prioridad": 3,
    "hora": "22-dic 06:49"
-  },
-  {
-   "clave": "nivel-GC=F-mínimo-3629",
-   "titulo": "Oro cruzó hacia abajo ⬇️ el mínimo de ayer (PDL)",
-   "texto": "Nivel 3,628.80 · precio 3,605.60. Zona de liquidez: ojo con barridas y rupturas falsas.",
-   "prioridad": 3,
-   "hora": "22-dic 06:49"
   }
  ],
- "btc_precio": 49066.5
+ "btc_precio": 48317.9
 }
