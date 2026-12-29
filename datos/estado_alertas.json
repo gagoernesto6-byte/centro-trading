@@ -1,10 +1,10 @@
 {
  "precios": {
-  "NQ=F": 28198.5,
-  "ES=F": 7483.5,
-  "BTC-USD": 48691.2109375,
-  "GC=F": 3607.39990234375,
-  "CL=F": 80.19000244140625,
+  "NQ=F": 28238.5,
+  "ES=F": 7482.75,
+  "BTC-USD": 49058.46875,
+  "GC=F": 3628.39990234375,
+  "CL=F": 80.83999633789062,
   "^VIX": 15.430000305175781
  },
  "enviadas": {
@@ -464,9 +464,10 @@
   "nivel-BTC-USD-máximo-50077": "2026-12-27T19:47:45.098979+00:00",
   "btc-call wall-50": "2026-12-27T19:47:49.499564+00:00",
   "nivel-BTC-USD-mínimo-48648": "2026-12-28T03:06:26.142107+00:00",
-  "nivel-GC=F-mínimo-3621": "2026-12-28T03:06:26.387357+00:00",
+  "nivel-GC=F-mínimo-3621": "2026-12-29T04:01:51.533749+00:00",
   "btc-gamma flip-49": "2026-12-28T03:06:30.439259+00:00",
-  "nivel-NQ=F-mínimo-28058": "2026-12-28T11:30:56.984337+00:00"
+  "nivel-NQ=F-mínimo-28058": "2026-12-28T11:30:56.984337+00:00",
+  "nivel-BTC-USD-mínimo-48912": "2026-12-29T04:01:51.301334+00:00"
  },
  "gamma": {
   "SPY": {
@@ -479,6 +480,20 @@
   }
  },
  "historial": [
+  {
+   "clave": "nivel-BTC-USD-mínimo-48912",
+   "titulo": "Bitcoin cruzó hacia arriba ⬆️ el mínimo de ayer (PDL)",
+   "texto": "Nivel 48,911.81 · precio 49,058.47. Zona de liquidez: ojo con barridas y rupturas falsas.",
+   "prioridad": 3,
+   "hora": "29-dic 00:01"
+  },
+  {
+   "clave": "nivel-GC=F-mínimo-3621",
+   "titulo": "Oro cruzó hacia arriba ⬆️ el mínimo de ayer (PDL)",
+   "texto": "Nivel 3,621.40 · precio 3,628.40. Zona de liquidez: ojo con barridas y rupturas falsas.",
+   "prioridad": 3,
+   "hora": "29-dic 00:01"
+  },
   {
    "clave": "nivel-CL=F-mínimo-80",
    "titulo": "Petróleo WTI cruzó hacia abajo ⬇️ el mínimo de ayer (PDL)",
@@ -814,21 +829,7 @@
    "texto": "Nivel 3,628.80 · precio 3,605.60. Zona de liquidez: ojo con barridas y rupturas falsas.",
    "prioridad": 3,
    "hora": "22-dic 06:49"
-  },
-  {
-   "clave": "redondo-ES=F-7400",
-   "titulo": "S&P 500 (ES) cruzó el número redondo 7,400",
-   "texto": "Precio 7,417.00. En números redondos se juntan órdenes y stops.",
-   "prioridad": 3,
-   "hora": "21-dic 11:57"
-  },
-  {
-   "clave": "nivel-BTC-USD-mínimo-45712",
-   "titulo": "Bitcoin cruzó hacia abajo ⬇️ el mínimo de ayer (PDL)",
-   "texto": "Nivel 45,711.89 · precio 45,092.30. Zona de liquidez: ojo con barridas y rupturas falsas.",
-   "prioridad": 3,
-   "hora": "21-dic 11:57"
   }
  ],
- "btc_precio": 48698.8
+ "btc_precio": 49066.5
 }
