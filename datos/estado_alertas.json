@@ -2,10 +2,10 @@
  "precios": {
   "NQ=F": 28052.0,
   "ES=F": 7454.75,
-  "BTC-USD": 48724.25,
+  "BTC-USD": 49678.30859375,
   "GC=F": 3570.800048828125,
   "CL=F": 78.25,
-  "^VIX": 16.18000030517578
+  "^VIX": 16.809999465942383
  },
  "enviadas": {
   "redondo-ES=F-7750": "2026-10-29T20:38:19.002243+00:00",
@@ -265,7 +265,7 @@
   "redondo-BTC-USD-66000": "2026-11-14T18:24:41.547040+00:00",
   "redondo-BTC-USD-64000": "2026-11-18T17:50:54.761966+00:00",
   "btc-put wall-64": "2026-11-18T01:20:32.718975+00:00",
-  "mov-BTC-USD-up": "2026-12-20T13:49:21.903681+00:00",
+  "mov-BTC-USD-up": "2026-12-30T22:19:47.904369+00:00",
   "btc-put wall-65": "2026-11-15T09:27:15.608130+00:00",
   "nivel-GC=F-mínimo-3871": "2026-11-16T07:52:02.662030+00:00",
   "nivel-NQ=F-mínimo-27695": "2026-11-16T18:00:15.877097+00:00",
@@ -475,7 +475,8 @@
   "gamma-QQQ-put wall-28020": "2026-12-29T20:07:23.685749+00:00",
   "rango-ES=F-20261229": "2026-12-29T20:07:35.958737+00:00",
   "rango-NQ=F-20261229": "2026-12-29T20:07:35.958770+00:00",
-  "nivel-GC=F-mínimo-3550": "2026-12-30T08:20:14.287845+00:00"
+  "nivel-GC=F-mínimo-3550": "2026-12-30T08:20:14.287845+00:00",
+  "nivel-BTC-USD-máximo-49234": "2026-12-30T22:19:47.904475+00:00"
  },
  "gamma": {
   "SPY": {
@@ -488,6 +489,20 @@
   }
  },
  "historial": [
+  {
+   "clave": "mov-BTC-USD-up",
+   "titulo": "Bitcoin 📈 sube +2.10 % en 1 h",
+   "texto": "Precio 49,678.31. Movimiento fuerte: revisa noticias antes de operar.",
+   "prioridad": 4,
+   "hora": "30-dic 18:19"
+  },
+  {
+   "clave": "nivel-BTC-USD-máximo-49234",
+   "titulo": "Bitcoin cruzó hacia arriba ⬆️ el máximo de ayer (PDH)",
+   "texto": "Nivel 49,233.66 · precio 49,678.31. Zona de liquidez: ojo con barridas y rupturas falsas.",
+   "prioridad": 3,
+   "hora": "30-dic 18:19"
+  },
   {
    "clave": "nivel-GC=F-mínimo-3550",
    "titulo": "Oro cruzó hacia arriba ⬆️ el mínimo de ayer (PDL)",
@@ -823,21 +838,7 @@
    "texto": "Precio 27,950. Nivel de opciones donde puede cambiar el comportamiento del precio.",
    "prioridad": 3,
    "hora": "23-dic 12:52"
-  },
-  {
-   "clave": "gamma-QQQ-put wall-27878",
-   "titulo": "NQ (Nasdaq 100) cruzó el put wall (~27,878)",
-   "texto": "Precio 27,950. Nivel de opciones donde puede cambiar el comportamiento del precio.",
-   "prioridad": 3,
-   "hora": "23-dic 12:52"
-  },
-  {
-   "clave": "rango-NQ=F-20261223",
-   "titulo": "NQ (Nasdaq 100) se salió del rango esperado (±94 pts)",
-   "texto": "Va +136 pts desde el cierre de ayer. Movimiento más grande de lo que esperaban las opciones.",
-   "prioridad": 4,
-   "hora": "23-dic 12:53"
   }
  ],
- "btc_precio": 48732.9
+ "btc_precio": 49659.5
 }
